@@ -29,7 +29,7 @@ A console-based train booking application built in core Java. Users can register
 ## How to Run
 1. Clone the repository:
    ```
-   git clone https://github.com/YOUR-USERNAME/train-booking-system.git
+   git clone https://github.com/KushagraDwivedi-dev/train-booking-system.git
    ```
 2. Open the project in IntelliJ IDEA.
 3. Run the `IRCTCAPP` class.
